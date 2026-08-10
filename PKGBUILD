@@ -55,7 +55,7 @@ build() {
       -mod=readonly \
       -modcacherw \
       -ldflags "\
-        -s -w
+        -linkmode external
         -X main.version=${pkgver}
         -X main.gitCommit=${pkgver}
       " \
