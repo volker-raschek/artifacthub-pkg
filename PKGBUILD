@@ -7,7 +7,7 @@ pkgname=(
   'artifacthub-scanner'
   'artifacthub-tracker'
 )
-pkgver=1.23.0 # renovate: datasource=github-tags depName=artifacthub/hub extractVersion='^v?(?<version>.*)$'
+pkgver=1.25.0 # renovate: datasource=github-tags depName=artifacthub/hub extractVersion='^v?(?<version>.*)$'
 pkgrel=1
 pkgdesc="Find, install and publish Cloud Native packages"
 arch=('aarch64' 'x86_64')
@@ -17,8 +17,8 @@ makedepends=("go" "tensorflow")
 source=(
   "$url/archive/refs/tags/v${pkgver}.zip"
 )
-sha512sums=('20e554c5fc83b7f7346714c50e4059cd20e6ff1d4c511e0a38514ff9e0f3b1cb41de0f3ea7ddc37a70ed4e435cefb430e56987cbb41640f42923d0d11523a674')
-b2sums=('340dd3f40efec108d94d0630755da1ed384171b810616aaafa672fbed2f1f71c1784a2d739df126fe0e846e57139fbe61aaa76e2be8100fbacacca780b98107f')
+sha512sums=('8e11620e84fc56800af0d119f0eb7eadf18903385a162bdf1ea8751ba7dc0d89c70cb5862fcd8b0fb6636b74bf016f39c93a6c7efdaa8344dbe02fd2f3a13c3f')
+b2sums=('43808d4f271c2c7ad06b89376cf6de862fe04b800efa6b405fdc6b249ac84edc79aaf4fc8a350d4c39b912c3f7bd91b82f06ef789b06763fd8f6a01a40b11446')
 
 prepare() {
   cd hub-${pkgver}
