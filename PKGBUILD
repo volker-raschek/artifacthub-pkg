@@ -7,7 +7,7 @@ pkgname=(
   'artifacthub-scanner'
   'artifacthub-tracker'
 )
-pkgver=1.25.0 # renovate: datasource=github-tags depName=artifacthub/hub extractVersion='^v?(?<version>.*)$'
+pkgver=1.26.0 # renovate: datasource=github-tags depName=artifacthub/hub extractVersion='^v?(?<version>.*)$'
 pkgrel=1
 pkgdesc="Find, install and publish Cloud Native packages"
 arch=('aarch64' 'x86_64')
